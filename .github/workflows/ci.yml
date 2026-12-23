@@ -16,7 +16,7 @@ concurrency:
 # re-runs the unit suite across every supported interpreter.
 jobs:
   check-ro:
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: avrea-ubuntu-24.04-2-vcpu
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
     strategy:
       matrix:
         python: ["3.11", "3.12", "3.13", "3.14"]
-    runs-on: blacksmith-2vcpu-ubuntu-2404
+    runs-on: avrea-ubuntu-24.04-2-vcpu
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
